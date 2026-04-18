@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forever-dreaming-scraper"
+version = "0.1.0"
+description = "Search and download Forever Dreaming transcripts"
+requires-python = ">=3.10"
+dependencies = [
+  "requests",
+  "beautifulsoup4",
+  "lxml",
+  "tqdm",
+  "playwright",
+]
+
+[project.scripts]
+forever-dreaming = "forever_dreaming.cli:scraper_main"
+forever-dreaming-session = "forever_dreaming.cli:session_main"
+
+[tool.setuptools]
+packages = ["forever_dreaming"]

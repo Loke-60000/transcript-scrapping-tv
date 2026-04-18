@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+pw-session/
+
+output/
+transcripts*/
+scrape_state*.json
+*.log
+shows*.txt
+
+# keep real session local only
+session.json
